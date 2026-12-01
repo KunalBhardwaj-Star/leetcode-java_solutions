@@ -14,8 +14,7 @@ class Solution {
             else if(n % 5 == 0)
                 n /= 5;
 
-            else 
-                return false;
+            else return false;
         }
 
         return true;
