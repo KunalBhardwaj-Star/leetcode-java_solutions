@@ -1,6 +1,5 @@
 class Solution {
     public boolean isUgly(int n) {
-
         if(n == 0)
             return false;
 
@@ -14,7 +13,8 @@ class Solution {
             else if(n % 5 == 0)
                 n /= 5;
 
-            else return false;
+            else
+                return false;
         }
 
         return true;
