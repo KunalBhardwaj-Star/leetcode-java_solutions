@@ -14,25 +14,26 @@ class Solution {
         return (a / gcd(a , b)) * b;
     }
 
-    private long countUgly(long x , long a , long b , long c){
+    private long getUglyCount(long x , long a , long b , long c){
         long ab = lcm(a , b);
-        long ac = lcm(a , c);
         long bc = lcm(b , c);
-        long abc = lcm(ab , c);
+        long ac = lcm(a , c);
+
+        long abc = lcm(a , lcm(b , c));
 
         return x / a + x / b + x / c - x / ab - x / bc - x / ac + x / abc;
     }
 
     public int nthUglyNumber(int n, int a, int b, int c) {
         long low = 1;
-        long high = 2_000_000_000L; 
+        long high = 2_000_000_000L;
 
         long answer = -1;
 
-        while (low <= high){
+        while(low <= high){
             long mid = (low + high) / 2;
 
-            long count = countUgly(mid , a, b, c);
+            long count = getUglyCount(mid , (long)a, (long)b , (long)c);
 
             if(count >= n){
                 high = mid - 1;
