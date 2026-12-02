@@ -742,6 +742,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0652-find-duplicate-subtrees](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0652-find-duplicate-subtrees) |
 | [0655-print-binary-tree](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0655-print-binary-tree) |
 | [0669-trim-a-binary-search-tree](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0669-trim-a-binary-search-tree) |
+| [0684-redundant-connection](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0743-network-delay-time) |
 | [0872-leaf-similar-trees](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0872-leaf-similar-trees) |
@@ -1449,6 +1450,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0515-find-largest-value-in-each-tree-row](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0547-number-of-provinces](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0547-number-of-provinces) |
 | [0655-print-binary-tree](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0655-print-binary-tree) |
+| [0684-redundant-connection](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0743-network-delay-time) |
 | [0994-rotting-oranges](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0994-rotting-oranges) |
@@ -1732,6 +1734,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0547-number-of-provinces) |
+| [0684-redundant-connection](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0684-redundant-connection) |
 | [0743-network-delay-time](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/1514-path-with-maximum-probability) |
 | [2076-process-restricted-friend-requests](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/2076-process-restricted-friend-requests) |
@@ -1817,6 +1820,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0547-number-of-provinces) |
+| [0684-redundant-connection](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0684-redundant-connection) |
 | [1254-number-of-closed-islands](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/1267-count-servers-that-communicate) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
