@@ -8,14 +8,14 @@ class Solution {
 
         int total = 0;
 
-        for(int n : nums){
-            currMax = Math.max(currMax + n , n);
-            currMin = Math.min(currMin + n , n);
+        for(int i = 0; i < nums.length ; i++){
+            currMax = Math.max(currMax + nums[i] , nums[i]);
+            maxSum = Math.max(currMax , maxSum);
 
-            maxSum = Math.max(maxSum , currMax);
-            minSum = Math.min(minSum , currMin);
+            currMin = Math.min(currMin + nums[i] , nums[i]);
+            minSum = Math.min(currMin , minSum);
 
-            total += n;
+            total += nums[i];
         }
 
         if(maxSum < 0)
