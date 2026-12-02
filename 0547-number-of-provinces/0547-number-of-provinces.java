@@ -1,63 +1,61 @@
 class Solution {
-    private class UnionFind{
-        private int[] parents;
-        private int[] rank;
-        private int components;
+    private class DSU{
+        int[] parent ;
+        int[] size;
+        int component;
 
-        public UnionFind(int n){
-            parents = new int[n];
-            rank = new int[n];
-            components = n;
+        DSU(int n){
+            this.parent = new int[n];
+            this.size = new int[n];
+            this.component = n;
 
-            for(int i = 0; i < n ; i++){
-                parents[i] = i;
+            for(int i = 0 ; i < n ;  i++){
+                parent[i] = i;
+                size[i] = 1;
             }
         }
 
         private int find(int x){
-            if(parents[x] != x){
-                parents[x] = find(parents[x]);
+            if(parent[x] != x){
+                parent[x] = find(parent[x]);
             }
 
-            return parents[x];
+            return parent[x];
         }
 
-        private boolean union(int x , int y){
-            int rootX = find(x);
-            int rootY = find(y);
+        private void union(int a , int b){
+            int rootA = find(a);
+            int rootB = find(b);
 
-            if(rootX == rootY)
-                return false;
-            
-            if(rank[rootX] > rank[rootY]){
-                parents[rootY] = rootX;
-            } else if(rank[rootX] < rank[rootY]){
-                parents[rootX] = rootY;
-            } else{
-                parents[rootY] = rootX;
-                rank[rootX]++;
+            if(rootA == rootB)  return ;
+
+            if(size[rootA] < size[rootB]){
+                int temp = rootB;
+                rootB = rootA;
+                rootA = temp;
             }
 
-            components--;
-            return true;
+            parent[rootB] = rootA;
+            size[rootA] += size[rootB];
+            component--;
         }
 
-        public int getComponents(){
-            return components;
+        private int getComponent(){
+            return component;
         }
     }
     public int findCircleNum(int[][] isConnected) {
         int n = isConnected.length;
-        UnionFind uf = new UnionFind(n);
+
+        DSU dsu = new DSU(n);
 
         for(int i = 0 ; i < n ; i++){
             for(int j = 0 ; j < n ; j++){
-                if(isConnected[i][j] == 1){
-                    uf.union(i , j);
-                }
+                if(isConnected[i][j] == 1)
+                    dsu.union(i , j);
             }
         }
 
-        return uf.getComponents();
+        return dsu.getComponent();
     }
 }
