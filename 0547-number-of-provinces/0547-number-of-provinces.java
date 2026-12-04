@@ -1,52 +1,50 @@
 class Solution {
-    private class DSU{
-        int[] parent ;
+    class DSU{
+        int components;
+        int[] par;
         int[] size;
-        int component;
 
         DSU(int n){
-            this.parent = new int[n];
+            this.components = n;
+            this.par = new int[n];
             this.size = new int[n];
-            this.component = n;
 
-            for(int i = 0 ; i < n ;  i++){
-                parent[i] = i;
+            for(int i = 0 ; i < n ; i++){
+                par[i] = i;
                 size[i] = 1;
             }
         }
 
-        private int find(int x){
-            if(parent[x] != x){
-                parent[x] = find(parent[x]);
-            }
+        int find(int x){
+            if(par[x] != x)
+                par[x] = find(par[x]);
 
-            return parent[x];
+            return par[x];
         }
 
-        private void union(int a , int b){
-            int rootA = find(a);
-            int rootB = find(b);
+        void union(int x , int y){
+            int rootX = find(x);
+            int rootY = find(y);
 
-            if(rootA == rootB)  return ;
+            if(rootX == rootY)  return ;
 
-            if(size[rootA] < size[rootB]){
-                int temp = rootB;
-                rootB = rootA;
-                rootA = temp;
+            if(size[rootX] < size[rootY]){
+                int temp = rootX;
+                rootX = rootY;
+                rootY = temp;
             }
 
-            parent[rootB] = rootA;
-            size[rootA] += size[rootB];
-            component--;
+            par[rootY] = rootX;
+            size[rootX] += size[rootY];
+            components--;
         }
 
-        private int getComponent(){
-            return component;
+        int countComp(){
+            return components;
         }
     }
     public int findCircleNum(int[][] isConnected) {
         int n = isConnected.length;
-
         DSU dsu = new DSU(n);
 
         for(int i = 0 ; i < n ; i++){
@@ -56,6 +54,6 @@ class Solution {
             }
         }
 
-        return dsu.getComponent();
+        return dsu.countComp();
     }
 }
