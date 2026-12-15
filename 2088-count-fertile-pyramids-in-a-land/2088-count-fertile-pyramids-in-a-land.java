@@ -1,22 +1,18 @@
-
 class Solution {
     public int countPyramids(int[][] grid) {
-        int n = grid.length, m = grid[0].length;
+        int m = grid.length , n = grid[0].length;
 
-        int[][] dp = new int[n][m];
+        int[][] dp = new int[m][n];
+
         int count = 0;
 
-        for (int i = 0; i < n; i++) {
-            for (int j = 0; j < m; j++) {
-
-                if (grid[i][j] == 1) {
+        for(int i = 0 ; i < m ; i++){
+            for(int j = 0 ; j < n ; j++){
+                if(grid[i][j] == 1){
                     dp[i][j] = 1;
 
-                    if (i - 1 >= 0 && j - 1 >= 0 && j + 1 < m) {
-                        dp[i][j] += Math.min(
-                            dp[i-1][j],
-                            Math.min(dp[i-1][j-1], dp[i-1][j+1])
-                        );
+                    if(i - 1 >= 0 && j - 1 >= 0 && j + 1 < n){
+                        dp[i][j] += Math.min(dp[i-1][j] , Math.min(dp[i-1][j+1] , dp[i-1][j-1]));
                     }
 
                     count += dp[i][j] - 1;
@@ -24,17 +20,13 @@ class Solution {
             }
         }
 
-        for (int i = n - 1; i >= 0; i--) {
-            for (int j = 0; j < m; j++) {
-
-                if (grid[i][j] == 1) {
+        for(int i = m-1 ; i >= 0 ; i--){
+            for(int j = 0 ; j < n ; j++){
+                if(grid[i][j] == 1){
                     dp[i][j] = 1;
 
-                    if (i + 1 < n && j - 1 >= 0 && j + 1 < m) {
-                        dp[i][j] += Math.min(
-                            dp[i+1][j],
-                            Math.min(dp[i+1][j-1], dp[i+1][j+1])
-                        );
+                    if(i + 1 < m && j - 1 >= 0 && j + 1 < n){
+                        dp[i][j] += Math.min(dp[i+1][j] , Math.min(dp[i+1][j+1] , dp[i+1][j-1]));
                     }
 
                     count += dp[i][j] - 1;
