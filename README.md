@@ -428,6 +428,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0672-bulb-switcher-ii) |
 | [0728-self-dividing-numbers](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0728-self-dividing-numbers) |
 | [0788-rotated-digits](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0788-rotated-digits) |
 | [0836-rectangle-overlap](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0836-rectangle-overlap) |
@@ -768,6 +769,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0652-find-duplicate-subtrees](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0652-find-duplicate-subtrees) |
 | [0655-print-binary-tree](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0655-print-binary-tree) |
 | [0669-trim-a-binary-search-tree](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0669-trim-a-binary-search-tree) |
+| [0672-bulb-switcher-ii](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0743-network-delay-time) |
@@ -1505,6 +1507,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0515-find-largest-value-in-each-tree-row](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0547-number-of-provinces](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0547-number-of-provinces) |
 | [0655-print-binary-tree](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0655-print-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0743-network-delay-time) |
@@ -1552,6 +1555,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0371-sum-of-two-integers](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0371-sum-of-two-integers) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0645-set-mismatch](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/0693-binary-number-with-alternating-bits) |
 | [1009-complement-of-base-10-integer](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/1009-complement-of-base-10-integer) |
 | [1310-xor-queries-of-a-subarray](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/1310-xor-queries-of-a-subarray) |
