@@ -581,6 +581,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1871-jump-game-vii](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/1871-jump-game-vii) |
 | [1872-stone-game-viii](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/1872-stone-game-viii) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/2262-total-appeal-of-a-string) |
@@ -1166,6 +1167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1980-find-unique-binary-string](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/1980-find-unique-binary-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2075-decode-the-slanted-ciphertext](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/2075-decode-the-slanted-ciphertext) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/KunalBhardwaj-Star/leetcode-java_solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
